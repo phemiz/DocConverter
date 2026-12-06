@@ -1,0 +1,9 @@
+.venv/
+node_modules/
+backend/work/
+backend/test/
+__pycache__/
+*.pyc
+frontend/dist/
+.env
+*.log
